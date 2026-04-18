@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f9fafb;
+}
+
+/* Add global styling */
+body {
+  @apply bg-orange-50;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
